@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fold Mates Privacy Policy</title>
+<link rel="stylesheet" href="../policy.css">
+<link rel="alternate" hreflang="ko" href="../">
+</head>
+<body><main>
+<h1>Fold Mates Privacy Policy</h1>
+<nav aria-label="Language and version"><a href="../" lang="ko" hreflang="ko">한국어</a> · English · <a href="#history">Version history</a></nav>
+<p class="muted">Operator: HonJa · Published December 7, 2026 · Effective December 15, 2026 (Korea Standard Time)</p>
+<p>The <a href="../history/2026-11-21.html" hreflang="ko">November 21, 2026 policy (Korean)</a> applies through December 14.</p>
+<div class="box"><strong>You can play without sending play records.</strong>
+<p>Your progress stays on your device. In betas that offer analytics, the game checks your age and asks you to opt in before sending play records. You can turn this off in Settings. ONE Store beta rewards are a separate choice.</p></div>
+
+<h2>1. When you play</h2>
+<p>Fold Mates is intended for people aged 13 and over. You do not need to register or sign in to a Fold Mates account. The current puzzle, stamps, friends and settings are saved on your device. HonJa does not upload the save file to its analytics server. Clearing local game data may erase your progress. Device or operating system backups depend on your own settings.</p>
+<p>The game has no ads or subscriptions. Release plans include a free mobile trial with a one-time full-game unlock, and a paid PC game with a free demo. Same-platform cloud saves are also planned. The current betas do not offer real-money in-app purchases or cloud saves. Stores handle their own accounts, downloads and transactions under their respective privacy policies.</p>
+
+<h2>2. Play records you choose to send</h2>
+<p>HonJa uses these records to see where people spend time or get stuck, and to improve puzzle difficulty, hints and controls. In a beta that offers analytics, if you confirm you are at least 14 and select the option to send play records, the app sends batches over HTTPS, normally about once a minute. You can decline or skip the age question and keep playing.</p>
+<table><tbody>
+<tr><th scope="row">Identifiers</th><td>A random installation ID, attempt and event IDs, build, platform, consent notice version and server receipt time. The installation ID is derived from a random value generated when you opt in. It connects records from the same installation. It is separate from advertising IDs and store account IDs.</td></tr>
+<tr><th scope="row">Puzzle activity</th><td>Village, level, mode, screen orientation, active play time, folds and target, starts, resumes, completions and exits, blocked departures, hints, undo, redo, restarts and rest stops reached. Some builds also support reply-postcard sequence numbers and difficulty.</td></tr>
+<tr><th scope="row">Results</th><td>Whether a special stamp was earned or a save succeeded, villages unlocked, characters drawn and remaining stamps, depending on the event.</td></tr>
+</tbody></table>
+<p>Analytics payloads exclude names, phone numbers, email addresses, dates of birth, contacts, message contents, precise location and payment information. Network handling and support email are described below.</p>
+
+<h2 id="deletion">3. How long records are kept and how to delete them</h2>
+<table><tbody>
+<tr><th scope="row">Raw records</th><td>The retention period is 90 days from server receipt. Older records can be summarized and deleted sooner when storage is under pressure.</td></tr>
+<tr><th scope="row">Level summaries</th><td>Counts and duration distributions grouped by date, build, platform and level expire 90 days after the earliest receipt in the group. They contain no installation ID and cannot be retrieved for an individual player.</td></tr>
+<tr><th scope="row">Rate limits</th><td>The installation ID and daily count are cleared on the next UTC day's cleanup, normally within about 25 hours. The receiving function briefly handles the source IP address in memory. Per-minute buckets derived from IP addresses and their counts are normally cleared within about four minutes and are kept separate from play records.</td></tr>
+<tr><th scope="row">Late uploads after withdrawal</th><td>A one-way hash of the installation ID blocks late uploads for 10 minutes. Expired hashes are cleared every five minutes.</td></tr>
+<tr><th scope="row">Unsent records</th><td>The device queues up to 256 events and about 180 KB, dropping the oldest first. Withdrawing consent clears the queue.</td></tr>
+</tbody></table>
+<p>The server deletes expired raw records and summaries hourly. Routine cleanup may take about an hour after expiry, and outages can delay it. HonJa does not make separate file backups of raw analytics records.</p>
+<p><strong>To withdraw consent,</strong> select “Turn Off and Delete” for play records in the game settings. This stops new collection and clears the local analytics ID and queue. If records may have been sent, the app keeps a deletion token and retries when the app has an internet connection. The server deletes that installation's raw records and daily counter. The app removes the token after confirmation. Uninstalling by itself does not send a deletion request. Before uninstalling, you can note the record number shown in Settings if you want to contact us by email.</p>
+
+<h2>4. Service providers and international transfers</h2>
+<p>When the app sends play records you opted into, or separately authorized stamp records during a ONE Store reward event, it transmits them to Supabase over HTTPS. The database is in Seoul, Republic of Korea. Supabase Pte. Ltd. (Singapore) handles receipt and storage. Supabase, Inc. (United States) provides support and operations when needed. Receiving functions may run near the player. Infrastructure logs, which may include connection IP addresses, are processed in EU data centers for security and operations. Raw IP addresses are not stored in the gameplay table.</p>
+<p>The game records have the retention periods in this policy. API and database logs on the Supabase Free plan have a one-day retention period. Other provider security and support records follow the provider's own retention rules. You can decline the optional transfer or withdraw in Settings and continue playing. For transfer questions, contact HonJa or privacy@supabase.com. <a href="https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq">Processing locations and safeguards</a> · <a href="https://supabase.com/legal/dpa">Data Processing Addendum</a> · <a href="https://supabase.com/legal/subprocessors">Subprocessors</a></p>
+
+<h2>5. Differences by platform</h2>
+<h3>Google Play</h3>
+<p>The first closed beta is planned to save progress locally without a separate login. The current beta functionality does not include Google Play Games account integration or cloud saves. The privacy notice in the distributed build indicates whether optional analytics is available.</p>
+<h3>Apple App Store</h3>
+<p>The iOS test build supports the optional analytics described above. In a build that includes the Messages game extension, choosing a match shares its invitation, match ID, puzzle and participant results with people in that conversation through Apple Messages. The extension uses participant information supplied by Messages and local match records to distinguish conversations and display results. It does not send conversation contents or your contacts to HonJa's analytics server.</p>
+<h3>ONE Store Beta Game Zone surveys and point rewards</h3>
+<p>In the verified Beta 3 release, the survey link and reward deadline were unset and enrollment was closed. The following applies only when the ONE Store event opens.</p>
+<ul>
+<li>Participants enter their mobile phone number and answers in an external Google Form. The game fills in a separate reward participation number. Opening the form sends the participation number to Google. Submitting it sends the phone number and answers to HonJa through Google. HonJa does not join these records to analytics installation IDs.</li>
+<li>Only with separate consent does the game send the participation number, cumulative special stamp count, build and verification value to Supabase and update the count until the deadline. Among participants who submit considered responses, stamp counts are used for selection and ties are drawn by lot. If you decline stamp reporting, your survey answers alone are considered.</li>
+<li>With separate consent to disclosure, HonJa provides the mobile number to ONE store Co., Ltd. to award points. Without that consent the reward cannot be delivered. You can still play. Neither the phone number nor the answers are sent to the analytics server. Before enrollment opens, the form will explain the data collected and disclosed, recipients, international processing and retention so you can choose whether to take part.</li>
+<li>Form responses, phone numbers, selection files and reward database records are destroyed promptly after rewards are delivered, within 30 days of survey closure at the latest. To request individual deletion, give HonJa your participation number. A one-way hash of a number erased during enrollment prevents resubmission until the first cleanup after closure. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+</ul>
+<h3>Steam and STOVE</h3>
+<p>These are planned stores for the paid PC game and free demo. Steam or STOVE account sign-in, collection of purchase history and cloud sync are not current Fold Mates features on these platforms. If an integration changes how data is handled, HonJa will give notice before offering it.</p>
+
+<h2>6. Younger players</h2>
+<p>You can play locally at 13. In betas with analytics, the game asks whether you are at least 14 without asking for a date of birth. Choosing “No” or skipping the question keeps analytics off. The age at which you can consent on your own depends on where you live. If local law requires a parent or guardian to consent for you, please continue without analytics. The current beta has no way to verify parental consent. If HonJa learns that a child's records were collected improperly, HonJa will delete them promptly. Parents and guardians may use the contact below.</p>
+
+<h2>7. Contact, rights and security</h2>
+<p>The privacy contact is Hyeonjun Cho (HonJa). Email <a href="mailto:foldmates.help@gmail.com">foldmates.help@gmail.com</a> to request access, correction, deletion, restriction of processing or withdrawal of consent. Use the record number shown in Settings for analytics or your participation number for rewards. If you lose it, an email address alone may not identify your installation. HonJa uses Gmail to handle the address and message you send, to verify your request and reply. Correspondence is deleted when that purpose is fulfilled, except where retention is required by law.</p>
+<p>HonJa handles requests promptly and will tell you the outcome within 10 days. Depending on local law, you may also object to processing, request portability or complain to your local data protection authority. In Korea, you can contact the <a href="https://privacy.kisa.or.kr/">Privacy Infringement Report Center (118)</a> or the <a href="https://www.kopico.go.kr/">Personal Information Dispute Mediation Committee</a>.</p>
+<p>HonJa encrypts data in transit and restricts server access and administrative keys. HonJa does not sell game analytics data or use advertising IDs or advertising tracking. When you visit this policy, GitHub Pages logs visitors' IP addresses for hosting security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages visitor data</a></p>
+
+<h2 id="history">8. Version history</h2>
+<p>Changes are announced on this page at least seven days before they take effect. If data categories or purposes change, the game will ask for consent again.</p>
+<ul><li>Effective December 15, 2026 · Five-platform policy and English edition. Clarified optional beta analytics, ONE Store rewards, retention, withdrawal, international processing and protections for younger players.</li>
+<li><a href="../history/2026-11-21.html" hreflang="ko">Effective November 21, 2026 · Original policy in full (Korean)</a></li></ul>
+</main></body></html>
