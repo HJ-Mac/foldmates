@@ -37,7 +37,7 @@
 <tr><th scope="row">Unsent records</th><td>The device queues up to 256 events and about 180 KB, dropping the oldest first. Withdrawing consent clears the queue.</td></tr>
 </tbody></table>
 <p>The server deletes expired raw records and summaries hourly. Routine cleanup may take about an hour after expiry, and outages can delay it. HonJa does not make separate file backups of raw analytics records.</p>
-<p><strong>To withdraw consent,</strong> select “Turn Off and Delete” for play records in the game settings. This stops new collection and clears the local analytics ID and queue. If records may have been sent, the app keeps a deletion token and retries when the app has an internet connection. The server deletes that installation's raw records and daily counter. The app removes the token after confirmation. Uninstalling by itself does not send a deletion request. Before uninstalling, you can note the record number shown in Settings if you want to contact us by email.</p>
+<p><strong>To withdraw consent,</strong> turn off “Send play data” in the game under Settings, on the General tab. In earlier versions without a General tab, choose “Turn Off and Delete” on the Play tab. This stops new collection and clears the local analytics ID and queue. If records may have been sent, the app keeps a deletion token and retries when the app has an internet connection. The server deletes that installation's raw records and daily counter. The app removes the token after confirmation. Uninstalling by itself does not send a deletion request. Before uninstalling, you can note the record number shown in the same place in Settings if you want to contact us by email.</p>
 
 <h2>4. Service providers and international transfers</h2>
 <p>When the app sends play records you opted into, or separately authorized stamp records during a ONE Store reward event, it transmits them to Supabase over HTTPS. The database is in Seoul, Republic of Korea. Supabase Pte. Ltd. (Singapore) handles receipt and storage. Supabase, Inc. (United States) provides support and operations when needed. Receiving functions may run near the player. Infrastructure logs, which may include connection IP addresses, are processed in EU data centers for security and operations. Raw IP addresses are not stored in the gameplay table.</p>
@@ -69,6 +69,7 @@
 
 <h2 id="history">8. Version history</h2>
 <p>Changes are announced on this page at least seven days before they take effect. If data categories or purposes change, the game will ask for consent again.</p>
-<ul><li>Effective December 15, 2026 · Five-platform policy and English edition. Clarified optional beta analytics, ONE Store rewards, retention, withdrawal, international processing and protections for younger players.</li>
+<ul><li>December 25, 2026 · Updated where to turn off play records to match the new settings screen. What we collect, why, and how long we keep it have not changed.</li>
+<li>Effective December 15, 2026 · Five-platform policy and English edition. Clarified optional beta analytics, ONE Store rewards, retention, withdrawal, international processing and protections for younger players.</li>
 <li><a href="../history/2026-11-21.html" hreflang="ko">Effective November 21, 2026 · Original policy in full (Korean)</a></li></ul>
 </main></body></html>
